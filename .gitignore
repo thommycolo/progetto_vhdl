@@ -1,0 +1,10 @@
+# GHDL / GTKWave
+*.vcd
+*.ghw
+*.o
+*.cf
+work-obj93.cf
+
+# OS files
+.DS_Store
+Thumbs.db
